@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Upload & Preview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Upload Image</h1>
+
+    <form id="uploadForm">
+        <input type="file" id="imageInput" name="imageFile" accept="image/*" required>
+        <button type="submit">Upload</button>
+    </form>
+
+    <p id="statusMessage"></p>
+
+    <h2>Uploaded Images</h2>
+    <ul id="imageList"></ul>
+
+    <div id="imagePreview" class="preview-popup">
+        <img src="" alt="Preview">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
